@@ -66,7 +66,7 @@ WantedBy=multi-user.target
 ///////Content//////////////////////  
 server {  
         listen 80 default_server;  
-        server_name pavlov.spitz.ninja;  
+        server_name your.domain.com;  
     location / {  
         proxy_pass         http://localhost:5001;  
         proxy_http_version 1.1;  
@@ -85,5 +85,5 @@ Requirements:
  1. Install certbot
 `sudo apt-get install certbot python-certbot-nginx`
  2. Register domain
-`sudo certbot --nginx -d pavlov.spitz.ninja`
+`sudo certbot --nginx -d your.domain.com`
  
