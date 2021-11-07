@@ -67,7 +67,7 @@ server {
 15. Login as Admin  
 16. Change password  
 17. Goto Hangfire -> Recurring Jobs -> Start: 	SteamService.CrawlSteamMaps  
-![Rent](./PavlovRconWebserver/Pictures/StartMapCrawl.png?raw=true)
+![MapCrawl](https://raw.githubusercontent.com/devinSpitz/PavlovRconWebserver/master/PavlovRconWebserver/Pictures/StartMapCrawl.png)
 18. Use the software as you like.
 
 Docker:
@@ -105,5 +105,5 @@ Steps:
 9. Login as Admin  
 10. Change password  
 11. Goto Hangfire -> Recurring Jobs -> Start: SteamService.CrawlSteamMaps  
-![Rent](./PavlovRconWebserver/Pictures/StartMapCrawl.png?raw=true)
+![CrawlMap](https://raw.githubusercontent.com/devinSpitz/PavlovRconWebserver/master/PavlovRconWebserver/Pictures/StartMapCrawl.png)
 12. Use the software as you like.  
